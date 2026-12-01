@@ -22,3 +22,9 @@ Bài thực hành môn Deep Learning:
 
 📁 BT05_CNN_Dang-Thanh-Phuong_3123580036
 ~~file docs
+
+📁 BT06_RNN_Đặng_Thanh_Phương-3123580036
+~~file docx
+
+📁 BT07_DL_NLP-Đặng_Thanh_Phương-3123580036
+~~file docx
